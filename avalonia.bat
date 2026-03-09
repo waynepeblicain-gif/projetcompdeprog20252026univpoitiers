@@ -52,3 +52,4 @@ cd Iteration0/Tetris/InterfaceTetris
 dotnet build
 
 dotnet run 
+pause

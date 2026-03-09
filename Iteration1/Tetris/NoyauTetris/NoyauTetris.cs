@@ -1,6 +1,13 @@
 ﻿namespace NoyauTetris;
 
-public class Class1
+enum TetrinoCouleur
 {
-
+    Blanc,
+    Noir,
+    Bleu,
+    Violet,
+    Rose
+}
+public class MainWindow
+{
 }
