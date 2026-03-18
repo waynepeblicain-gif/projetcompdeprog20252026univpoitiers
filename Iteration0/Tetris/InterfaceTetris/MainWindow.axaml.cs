@@ -72,7 +72,29 @@ public partial class MainWindow : Window
                 TombeInterface();
             }
         };
-    } 
+    public IBrush ConvertirCouleur (Couleur couleur)
+    {
+        switch(couleur){
+            case Couleur.Blanc:
+            return Brushes.White;
+
+            case Couleur.Noir:
+            return Brushes.Black;
+
+            case Couleur.Bleu:
+            return Brushes.Bleu;
+
+            case Couleur.Rose:
+            return Brushes.Pink;
+
+            case Couleur.Violet:
+            return Brushes.Purple
+        }
+    }
+    
+    }
+
+
 
     /* Dessine un rectangle dans le TetrisCanvas, à la position (x, y), de largeur width, 
     de hauteur height (en pixels) et de couleur couleur. */
@@ -87,44 +109,44 @@ public partial class MainWindow : Window
         });
     }
 
-    /*Cette fonction permet de démarrer le Jeu*/
+    /* ... */
     public void DemarrerInterface()
     {
         Console.WriteLine("Démarrage du jeu de Tetris à coder...");
     }
 
-    /*Cette fonction permet de déplacer le tétrominos à droite*/
+    /* ... */
     public void DroiteInterface()
     {
         Console.WriteLine("Déplacement à droite à coder...");
     }
 
-    /*Cette fonction permet de déplacer le tétrominos à gauche*/
+    /* ... */
     public void GaucheInterface()
     {
         Console.WriteLine("Déplacement à gauche à coder...");
     }
 
-    /*Cette fonction permet de forcer le déplacement du tétrominos vers le bas*/
+    /* ... */
     public void BasInterface()
     {
         Console.WriteLine("Déplacement en bas à coder...");
     }
 
-    /*Cette fonction permet de forcer le déplacement du tétrominos vers le bas*/
+    /* ... */
     public void TombeInterface()
     {
         Console.WriteLine("Déplacement rapide en bas à coder...");
 
     }
 
-    /*Cette fonction permet de faire une rotation du tétrominos vers la droite*/
+    /* ... */
     public void RotationDroiteInterface()
     {
         Console.WriteLine("Rotation à droit à coder...");
     }
 
-    /*Cette fonction permet de faire une rotation du tétrominos vers la gauche*/
+    /* ... */
     public void RotationGaucheInterface()
     {
         Console.WriteLine("Rotation à gauche à coder...");
